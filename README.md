@@ -43,11 +43,11 @@ cd /path/to/weirdness_extreme_filter_project
 
 参数说明（中文）：
 - `--seed <seed>`：必需，十进制 64 位种子值（例如 98765432101954093）。
-- `--threads N`：可选，使用的线程数。若系统/编译不支持 OpenMP，则程序将使用单线程运行。
+- `--threads N`：可选，使用的线程数。
 
 Parameters (English):
 - `--seed <seed>`: required, 64-bit seed in decimal (e.g. 98765432101954093).
-- `--threads N`: optional, number of threads to use. If OpenMP is not available the program will run single-threaded.
+- `--threads N`: optional, number of threads to use. 
 
 Output / 输出：
 The program prints progress to stdout and writes final coordinates to `weirdness_extreme_result.txt`.
@@ -58,5 +58,5 @@ The program prints progress to stdout and writes final coordinates to `weirdness
 ## 参考
 
 - [Cubiomes - xpple fork](https://github.com/xpple/cubiomes)
-- [Original Cubiomes - Cubitect](https://github.com/Cubitect/cubiomes)
+- [Cubiomes - Cubitect](https://github.com/Cubitect/cubiomes)
 - [Minecraft Wiki - Weirdness](https://minecraft.wiki)
