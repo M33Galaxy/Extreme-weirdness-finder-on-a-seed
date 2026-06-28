@@ -28,34 +28,6 @@ gcc weirdness_extreme_filter.c noise.c util.c -I. -O3 -march=native -fopenmp -fw
 clang weirdness_extreme_filter.c noise.c util.c -I. -O3 -march=native -fopenmp=libomp -fwrapv -lm -o weirdness_extreme_filter
 ```
 
-## Usage
-
-Run the compiled executable:
-```bash
-./weirdness_extreme_filter
-```
-
-The program will output seeds with extreme weirdness coordinates to stdout.
-
-## Output Format
-
-Each line contains:
-- Seed (64-bit integer)
-- X coordinate
-- Z coordinate
-- Weirdness value
-
-## Dependencies
-
-This project depends on:
-- `noise.h/.c` - Perlin noise and terrain generation
-- `rng.h` - Random number generation
-- `xrms.h` - Permutation tables for RNG
-- `util.h/.c` - Utility functions
-
-## License
-
-Refer to the original Cubiomes project license.
 
 ## References
 
