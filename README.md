@@ -1,23 +1,14 @@
-# Weirdness Extreme Filter
+# Extreme Weirdness Finder On A Seed 
 
-A high-performance Minecraft seed finder for locating extreme weirdness terrain in Java Edition 1.18+.
-
-Extracted from the [Cubiomes](https://github.com/xpple/cubiomes) library - a standalone C library that mimics Minecraft's biome and feature generation.
+# 特定种子上的极端奇异值点查找工具
 
 ## Features
 
-- Fast multi-threaded seed scanning using OpenMP
-- Detects extreme weirdness (Y >= 0.91 or Y <= 1.11)
-- Optimized search with progressive refinement stages
-- Supports periodic boundary detection at world limits
+## 特点
+
+这个程序使用了噪声采样缓存，多级octave过滤，同时利用了A octaves的131072格周期循环等多种优化方法，极大地提高了筛选一个特定种子上的极端奇异性坐标的速度，在8线程下可以在数秒至20多秒内筛完一个种子世界边界（±3000万格）内的所有奇异性绝对值大于1.8的地方。
 
 ## Building
-
-### Requirements
-- GCC or Clang with C99 support
-- OpenMP support
-- CMake 3.10+ (optional, can build manually)
-- Math library (libm)
 
 ### With CMake
 ```bash
@@ -53,19 +44,6 @@ Each line contains:
 - X coordinate
 - Z coordinate
 - Weirdness value
-
-## Configuration
-
-Search parameters can be modified in the source code:
-- `STEP1_MIN`, `STEP1_MAX`: Initial search range
-- `STEP1_STRIDE`: Initial grid spacing
-- `STEP6_STRIDE`, `STEP7_STRIDE`: Refinement levels
-- `STEP6_THRESH`, `STEP7_THRESH`: Weirdness thresholds
-
-## Performance
-
-Multi-threaded execution scales with available CPU cores via OpenMP.
-Typical performance: ~100M seeds/second on modern CPUs with -O3 optimization.
 
 ## Dependencies
 
